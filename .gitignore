@@ -18,6 +18,65 @@ __pycache__/
 .DS_Store
 **/.DS_Store
 ui/src/ui/__screenshots__/
+
+# Tauri specific
+src-tauri/target/
+src-tauri/Cargo.lock
+*.tar.gz
+*.dmg
+*.deb
+*.rpm
+*.msi
+*.app
+
+# Icon generation scripts
+src-tauri/create_icons.py
+src-tauri/create_simple_icons.py
+
+# Logs
+*.log
+logs/
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+
+# Dependency directories
+jspm_packages/
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# dotenv environment variables file
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+Thumbs.db
 ui/playwright-report/
 ui/test-results/
 packages/dashboard-next/.next/
