@@ -1,0 +1,123 @@
+{
+  "timestamp": "2026-03-31T16:04:11.835Z",
+  "service_status": {
+    "llamacpp": {
+      "status": "OK",
+      "response_time": 3,
+      "details": "{\"status\":\"ok\"}"
+    },
+    "gateway": {
+      "status": "OK",
+      "response_time": 1,
+      "details": "{\"ok\":true,\"status\":\"live\"}"
+    }
+  },
+  "api_tests": [
+    {
+      "name": "基础连接测试",
+      "success": true,
+      "response_time": 2667,
+      "tokens_used": 59,
+      "content_length": 0,
+      "performance_rating": "良好"
+    },
+    {
+      "name": "短消息测试",
+      "success": true,
+      "response_time": 5282,
+      "tokens_used": 109,
+      "content_length": 0,
+      "performance_rating": "良好"
+    },
+    {
+      "name": "中等长度测试",
+      "success": true,
+      "response_time": 7846,
+      "tokens_used": 162,
+      "content_length": 14,
+      "performance_rating": "良好"
+    }
+  ],
+  "performance_tests": [
+    {
+      "name": "快速响应测试",
+      "success": true,
+      "response_time": 621,
+      "target_time": 3000,
+      "meets_target": true,
+      "performance_score": 100,
+      "tokens_used": 19
+    },
+    {
+      "name": "标准响应测试",
+      "success": true,
+      "response_time": 2834,
+      "target_time": 6000,
+      "meets_target": true,
+      "performance_score": 100,
+      "tokens_used": 61
+    },
+    {
+      "name": "复杂响应测试",
+      "success": true,
+      "response_time": 5359,
+      "target_time": 12000,
+      "meets_target": true,
+      "performance_score": 100,
+      "tokens_used": 113
+    }
+  ],
+  "functionality_tests": [
+    {
+      "name": "身份识别测试",
+      "success": true,
+      "response_time": 5303,
+      "content_length": 0,
+      "keywords_found": [],
+      "keyword_match_rate": 0,
+      "functionality_score": 30
+    },
+    {
+      "name": "中文理解测试",
+      "success": true,
+      "response_time": 4401,
+      "content_length": 0,
+      "keywords_found": [],
+      "keyword_match_rate": 0,
+      "functionality_score": 30
+    },
+    {
+      "name": "逻辑推理测试",
+      "success": true,
+      "response_time": 6568,
+      "content_length": 0,
+      "keywords_found": [],
+      "keyword_match_rate": 0,
+      "functionality_score": 30
+    },
+    {
+      "name": "编程能力测试",
+      "success": true,
+      "response_time": 5471,
+      "content_length": 0,
+      "keywords_found": [],
+      "keyword_match_rate": 0,
+      "functionality_score": 30
+    },
+    {
+      "name": "创意能力测试",
+      "success": true,
+      "response_time": 4440,
+      "content_length": 0,
+      "keywords_found": [],
+      "keyword_match_rate": 0,
+      "functionality_score": 30
+    }
+  ],
+  "summary": {
+    "total_tests": 11,
+    "passed_tests": 11,
+    "failed_tests": 0,
+    "success_rate": "100.0"
+  }
+}
